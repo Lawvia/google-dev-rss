@@ -5,15 +5,23 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:28:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:04:27 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
-      <link>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" alt="part 2 header" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" type="image/png" />
+      <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
+      <link>https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-div.2e16d0ba.fill-800x400.png" alt="antigravity-eclipse-hero-light-divider-1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/antigravity-eclipse-hero-light-div.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Catch token misuse with Agent Anomaly Detection</title>
+      <link>https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-800x400.png" alt="header_draft_1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.]]&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
@@ -22,6 +30,14 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_77ppvq77ppv.2e16d0ba.fill-800x400.jpg" type="image/png" />
+    </item>
+    <item>
+      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
+      <link>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" alt="part 2 header" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.]]&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
     <item>
       <title>Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips</title>
@@ -56,22 +72,6 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00-hero-banner.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
-      <title>How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI</title>
-      <link>https://developers.googleblog.com/en/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-image-1600x900.2e16d0ba.fill-800x400.png" alt="meta-image-1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Workforce/Workload Identity Federation, managing third-party 3-legged OAuth (3LO) for Federated Connectors through the Keystore, and configuring on-demand per-tool OAuth for custom ADK agents using Vertex AI Agent Engine and GCP Auth Manager.]]&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-image-1600x900.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Check what your AI agents do before they do it, with Semantic governance policies</title>
-      <link>https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_2.2e16d0ba.fill-800x400.png" alt="Semantic governance policies check three proposed agent actions: one email is allowed, and two actions are denied" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.]]&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_2.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
       <title>How to securely connect internal Cloud Run MCP servers to Gemini Enterprise</title>
       <link>https://developers.googleblog.com/en/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/</link>
       <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_image_1600x900.2e16d0ba.fill-800x400.png" alt="header_image_1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.]]&gt;</description>
@@ -80,12 +80,12 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_image_1600x900.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
-      <title>Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs</title>
-      <link>https://developers.googleblog.com/en/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ai-1-meta_4.2e16d0ba.fill-800x400.png" alt="Ai-1-meta (4)" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments.]]&gt;</description>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ai-1-meta_4.2e16d0ba.fill-800x400.png" type="image/png" />
+      <title>Check what your AI agents do before they do it, with Semantic governance policies</title>
+      <link>https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_2.2e16d0ba.fill-800x400.png" alt="Semantic governance policies check three proposed agent actions: one email is allowed, and two actions are denied" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.]]&gt;</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_2.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
   </channel>
 </rss>
