@@ -5,8 +5,24 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:03:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:24:27 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What's new in TensorFlow 2.22</title>
+      <link>https://developers.googleblog.com/en/whats-new-in-tensorflow-222/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-800x400.jpg" alt="TensorFlow_2.22_Blog_Banner" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/whats-new-in-tensorflow-222/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-800x400.jpg" type="image/png" />
+    </item>
+    <item>
+      <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
+      <link>https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-800x400.png" alt="adk-kotlin-2-0-social-share-final" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.]]&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
     <item>
       <title>Bringing Health AI to the Edge with MedGemma 2</title>
       <link>https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/</link>
@@ -14,6 +30,14 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiwi.2e16d0ba.fill-800x400.jpg" type="image/png" />
+    </item>
+    <item>
+      <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
+      <link>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" alt="banner-1600x900 (2)" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>On-device structured decisions in Google AI Edge Gallery</title>
@@ -30,14 +54,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
-      <link>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" alt="banner-1600x900 (2)" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Longitudinal simulations for evaluating AI health agents</title>
@@ -70,22 +86,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
-      <link>https://developers.googleblog.com/en/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_77ppvq77ppv.2e16d0ba.fill-800x400.jpg" alt="Gemini_Generated_Image_77ppvq77ppvq77pp" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API. The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files. Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_77ppvq77ppv.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips</title>
-      <link>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ironwood_header_banner.2e16d0ba.fill-800x400.jpg" alt="Ironwood header banner" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.]]&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Ironwood_header_banner.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
   </channel>
 </rss>
