@@ -5,8 +5,16 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:24:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:58:20 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</title>
+      <link>https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-800x400.png" alt="05-social-share" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, "Agents are sessions, not requests", and the reader can hand the example to their coding agent.]]&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
     <item>
       <title>What's new in TensorFlow 2.22</title>
       <link>https://developers.googleblog.com/en/whats-new-in-tensorflow-222/</link>
@@ -40,20 +48,20 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
-      <title>On-device structured decisions in Google AI Edge Gallery</title>
-      <link>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" alt="hero_gallery_decision_api_meta_v2_1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
       <title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
       <link>https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</link>
       <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" alt="Header Image" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.]]&gt;</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" type="image/png" />
+    </item>
+    <item>
+      <title>On-device structured decisions in Google AI Edge Gallery</title>
+      <link>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" alt="hero_gallery_decision_api_meta_v2_1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.]]&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Longitudinal simulations for evaluating AI health agents</title>
@@ -78,14 +86,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/catch-token-misuse-with-agent-anomaly-detection/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/header_draft_1600x900.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
-      <link>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" alt="part 2 header" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips. It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.]]&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/part_2_header.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
   </channel>
 </rss>
