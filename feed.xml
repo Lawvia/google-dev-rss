@@ -5,8 +5,24 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:13:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:55:40 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
+      <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
+      <link>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" alt="adk-java-2-0-social-share" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
     <item>
       <title>Google AI Studio: Publish more, see your data, track usage</title>
       <link>https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/</link>
@@ -70,22 +86,6 @@
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiwi.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)</title>
-      <link>https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" alt="Header Image" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Securing machine-to-machine access to Gemini Enterprise agents</title>
-      <link>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" alt="banner-1600x900 (2)" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/securing-machine-to-machine-access-to-gemini-enterprise-agents/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner-1600x900_2.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
   </channel>
 </rss>
