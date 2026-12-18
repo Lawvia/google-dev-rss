@@ -5,15 +5,23 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:18:04 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
-      <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+      <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
+      <link>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" alt="meta-social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
+      <link>https://developers.googleblog.com/en/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a67577.2e16d0ba.fill-800x400.jpg" alt="Gemini_Generated_Image_86eb2a67577c8951" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a67577.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
     <item>
       <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
@@ -22,6 +30,14 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
+      <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Google AI Studio: Publish more, see your data, track usage</title>
@@ -70,22 +86,6 @@
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>On-device structured decisions in Google AI Edge Gallery</title>
-      <link>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" alt="hero_gallery_decision_api_meta_v2_1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_gallery_decision_api_meta_v2_.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Bringing Health AI to the Edge with MedGemma 2</title>
-      <link>https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiwi.2e16d0ba.fill-800x400.jpg" alt="Gemini_Generated_Image_kgiwiakgiwiakgiw" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.]]&gt;</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/bringing-health-ai-to-the-edge-with-medgemma-2/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_kgiwiakgiwi.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
   </channel>
 </rss>
