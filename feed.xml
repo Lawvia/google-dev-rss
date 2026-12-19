@@ -5,8 +5,40 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:18:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:13:10 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</title>
+      <link>https://developers.googleblog.com/en/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemma_rlft_pareto_headline_light.2e16d0ba.fill-800x400.png" alt="gemma_rlft_pareto_headline_light" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemma_rlft_pareto_headline_light.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
+      <link>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" alt="banner_robotics_helium" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps</title>
+      <link>https://developers.googleblog.com/en/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-800x400.png" alt="Transition to LiteRT" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Self evolving AI in practice: Six emerging enterprise patterns</title>
+      <link>https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2_.2e16d0ba.fill-800x400.png" alt="00_banner_project_chrysalis_part2_1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2_.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
     <item>
       <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
       <link>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link>
@@ -24,20 +56,20 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a67577.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
     <item>
-      <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
-      <link>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" alt="adk-java-2-0-social-share" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
       <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
       <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
       <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
+      <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
+      <link>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" alt="adk-java-2-0-social-share" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Google AI Studio: Publish more, see your data, track usage</title>
@@ -54,38 +86,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_y1_w2_cards_calm_icons_1600x9.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog</title>
-      <link>https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/discovery_islands_header_comic.2e16d0ba.fill-800x400.jpg" alt="Discovery_islands_header_comic" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.]]&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/discovery_islands_header_comic.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Declare AI agent workloads once and run them from your laptop to Kubernetes with AX</title>
-      <link>https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-800x400.png" alt="05-social-share" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, "Agents are sessions, not requests", and the reader can hand the example to their coding agent.]]&gt;</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/run-ai-agents-on-kubernetes-with-ax/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/05-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>What's new in TensorFlow 2.22</title>
-      <link>https://developers.googleblog.com/en/whats-new-in-tensorflow-222/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-800x400.jpg" alt="TensorFlow_2.22_Blog_Banner" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/whats-new-in-tensorflow-222/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-800x400.jpg" type="image/png" />
-    </item>
-    <item>
-      <title>Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM</title>
-      <link>https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-800x400.png" alt="adk-kotlin-2-0-social-share-final" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.]]&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-kotlin-2-0-social-share-final.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
   </channel>
 </rss>
