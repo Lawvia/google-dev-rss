@@ -5,8 +5,16 @@
     <link>https://developers.googleblog.com/en/search/</link>
     <description>Latest updates from Google Developers Search team</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:23:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:49:21 +0000</lastBuildDate>
     <atom:link href="https://lawvia.github.io/google-dev-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Using decision models with A2UI</title>
+      <link>https://developers.googleblog.com/en/using-decision-models-with-a2ui/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-800x400.png" alt="01-banner (1)" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...]]&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/using-decision-models-with-a2ui/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
     <item>
       <title>Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs</title>
       <link>https://developers.googleblog.com/en/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
@@ -14,14 +22,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemma_rlft_pareto_headline_light.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
-      <link>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" alt="banner_robotics_helium" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps</title>
@@ -32,20 +32,20 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Transition_to_LiteRT.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
+      <title>Go agentic across robotics domains with Gemini Helium and Google Antigravity</title>
+      <link>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" alt="banner_robotics_helium" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/banner_robotics_helium.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
       <title>Self evolving AI in practice: Six emerging enterprise patterns</title>
       <link>https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
       <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2_.2e16d0ba.fill-800x400.png" alt="00_banner_project_chrysalis_part2_1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.]]&gt;</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/00_banner_project_chrysalis_part2_.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
-      <link>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" alt="meta-social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.]]&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Run Gemma 4 faster on desktop with new LiteRT accelerators</title>
@@ -56,12 +56,12 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a67577.2e16d0ba.fill-800x400.jpg" type="image/png" />
     </item>
     <item>
-      <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
-      <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+      <title>Beyond the chat window: Calling Gemini Enterprise agents with A2A</title>
+      <link>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" alt="meta-social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.]]&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta-social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
       <title>Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents</title>
@@ -72,20 +72,20 @@
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/adk-java-2-0-social-share.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
     <item>
+      <title>Evaluating sandbox agents with Harbor on Gemini platform</title>
+      <link>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" alt="Figure-0-Social-1200x630" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://developers.googleblog.com/en/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Figure-0-Social-1200x630.2e16d0ba.fill-800x400.png" type="image/png" />
+    </item>
+    <item>
       <title>Google AI Studio: Publish more, see your data, track usage</title>
       <link>https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/</link>
       <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-800x400.png" alt="Hero Image" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.]]&gt;</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://developers.googleblog.com/en/publish-more-apps-google-ai-studio/</guid>
       <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Hero_Image.2e16d0ba.fill-800x400.png" type="image/png" />
-    </item>
-    <item>
-      <title>Tuning evaluation metrics to your agent's domain</title>
-      <link>https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/</link>
-      <description>&lt;![CDATA[&lt;img src="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_y1_w2_cards_calm_icons_1600x9.2e16d0ba.fill-800x400.png" alt="hero_y1_w2_cards_calm_icons_1600x900" style="max-width: 100%; height: auto;"&gt;&lt;br&gt;&lt;br&gt;Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain/</guid>
-      <enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/hero_y1_w2_cards_calm_icons_1600x9.2e16d0ba.fill-800x400.png" type="image/png" />
     </item>
   </channel>
 </rss>
